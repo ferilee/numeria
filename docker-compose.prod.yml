@@ -1,0 +1,23 @@
+services:
+  kota-aljabar:
+    image: ghcr.io/ferilee/kota-aljabar:${IMAGE_TAG:?IMAGE_TAG wajib diisi}
+    container_name: kota-aljabar
+    restart: unless-stopped
+    env_file:
+      - ${ENV_FILE:-.env.production}
+    environment:
+      NODE_ENV: production
+      PORT: 3000
+      DATABASE_URL: file:/app/data/kota-aljabar.db
+    volumes:
+      - kota_aljabar_data:/app/data
+    networks:
+      - ferileenet
+
+volumes:
+  kota_aljabar_data:
+    name: kota_aljabar_data
+
+networks:
+  ferileenet:
+    external: true

@@ -1,0 +1,12 @@
+.git
+.expo
+.react-router
+.output
+data
+mobile/.expo
+mobile/android
+mobile/ios
+node_modules
+**/node_modules
+*.log
+.env*

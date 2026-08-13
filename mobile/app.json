@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "Kota Aljabar",
+    "slug": "kota-aljabar",
+    "version": "0.1.0",
+    "orientation": "landscape",
+    "scheme": "kotaaljabar",
+    "userInterfaceStyle": "dark",
+    "android": {
+      "package": "id.ferilee.kotaaljabar",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "backgroundColor": "#050b16"
+      }
+    },
+    "plugins": ["expo-router", "expo-secure-store", "expo-sqlite"],
+    "experiments": { "typedRoutes": true }
+  }
+}

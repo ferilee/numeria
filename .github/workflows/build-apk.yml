@@ -1,0 +1,52 @@
+name: Build Pilot APK
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Require Expo token
+        env:
+          EXPO_TOKEN: ${{ secrets.EXPO_TOKEN }}
+        run: |
+          if [ -z "$EXPO_TOKEN" ]; then
+            echo "Add EXPO_TOKEN to GitHub Actions repository secrets." >&2
+            exit 1
+          fi
+
+      - name: Checkout
+        uses: actions/checkout@v5
+
+      - name: Set up pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 11.20.0
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v6
+        with:
+          node-version: 22.22.0
+          cache: pnpm
+
+      - name: Set up Expo and EAS
+        uses: expo/expo-github-action@v8
+        with:
+          eas-version: latest
+          token: ${{ secrets.EXPO_TOKEN }}
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Require initialized EAS project
+        run: |
+          node -e "const c=require('./mobile/app.json'); if (!c.expo?.extra?.eas?.projectId) { console.error('Run pnpm mobile:eas:init and commit the generated EAS projectId first.'); process.exit(1) }"
+
+      - name: Trigger preview APK build
+        working-directory: mobile
+        run: eas build --platform android --profile preview --non-interactive --no-wait
