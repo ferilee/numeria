@@ -11,8 +11,8 @@ COPY mobile/package.json mobile/package.json
 RUN pnpm config set fetch-retries 5 \
     && pnpm config set fetch-retry-maxtimeout 120000 \
     && pnpm config set fetch-timeout 300000
-RUN --mount=type=cache,id=kota-aljabar-pnpm,target=/pnpm/store \
-    pnpm --filter kota-aljabar install --frozen-lockfile
+RUN --mount=type=cache,id=numeria-pnpm,target=/pnpm/store \
+    pnpm --filter numeria install --frozen-lockfile
 COPY . .
 RUN pnpm build
 

@@ -1,4 +1,4 @@
-# Kota Aljabar — Domain Language
+# Numeria — Domain Language
 
 ## Kelas
 
@@ -14,7 +14,7 @@ Instalasi aplikasi milik seorang Siswa. Setelah proses bergabung, Perangkat mene
 
 ## Dunia
 
-Kelompok materi dalam peta permainan. MVP memiliki satu Dunia, yaitu Kota Aljabar untuk Aljabar kelas X.
+Kelompok materi dalam peta permainan. MVP memiliki satu Dunia awal, Numeria Aljabar, untuk Aljabar kelas X. Dunia berikutnya dapat memuat Geometri, Statistika, Kalkulus, atau topik lain.
 
 ## Misi
 

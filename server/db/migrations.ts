@@ -2,7 +2,7 @@ import { runMigrations } from "@agent-native/core/db";
 
 type Migration = Parameters<typeof runMigrations>[0][number];
 
-export const GAME_MIGRATIONS_TABLE = "kota_aljabar_migrations";
+export const GAME_MIGRATIONS_TABLE = "numeria_migrations";
 
 export const gameMigrations: Migration[] = [{
   version: 1,

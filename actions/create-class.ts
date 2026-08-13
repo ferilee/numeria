@@ -8,7 +8,7 @@ function makeJoinCode(): string {
 }
 
 export default defineAction({
-  description: "Create a Kota Aljabar class for the signed-in teacher.",
+  description: "Create a Numeria class for the signed-in teacher.",
   schema: z.object({ name: z.string().trim().min(3).max(80) }),
   run: async ({ name }, ctx) => {
     const teacherEmail = ctx?.userEmail;

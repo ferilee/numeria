@@ -4,5 +4,5 @@ import { getDb, schema } from "../db/index.js";
 
 export default defineEventHandler(async () => {
   await getDb().select({ value: count() }).from(schema.worlds);
-  return { ok: true, service: "kota-aljabar" };
+  return { ok: true, service: "numeria" };
 });

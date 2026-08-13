@@ -9,7 +9,7 @@ export default createAuthPlugin({
     "/api/mobile/v1/hints",
   ],
   marketing: {
-    appName: "Kota Aljabar",
+    appName: "Numeria",
     tagline: "Game petualangan Aljabar kelas X yang memberi guru bukti belajar nyata.",
     features: [
       "Sepuluh misi dan delapan puluh tantangan terkurasi",

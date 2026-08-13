@@ -3,7 +3,7 @@ import * as SecureStore from "expo-secure-store";
 import * as SQLite from "expo-sqlite";
 import type { Bootstrap } from "./types";
 
-const dbPromise = SQLite.openDatabaseAsync("kota-aljabar.db");
+const dbPromise = SQLite.openDatabaseAsync("numeria.db");
 const TOKEN_KEY = "student-device-token";
 const INSTALLATION_KEY = "installation-id";
 

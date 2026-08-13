@@ -1,6 +1,6 @@
 # Deployment production di Arcane
 
-Kota Aljabar adalah proyek terpisah dari Dianyssa. Gunakan image, volume SQLite, domain, dan proyek Arcane sendiri agar kegagalan satu aplikasi tidak memengaruhi yang lain.
+Numeria adalah proyek terpisah dari Dianyssa. Gunakan image, volume SQLite, domain, dan proyek Arcane sendiri agar kegagalan satu aplikasi tidak memengaruhi yang lain.
 
 ## Persiapan
 
@@ -15,14 +15,14 @@ Image dibuat melalui workflow GitHub Actions **Publish Backend Image**. Input wo
 
 Arcane menggunakan `.env.production` secara default. Bila nama file environment di Arcane berbeda, set variabel Compose `ENV_FILE` ke nama file tersebut.
 
-Di Nginx Proxy Manager, arahkan domain ke `http://kota-aljabar:3000`, aktifkan WebSocket, lalu pasang sertifikat Let's Encrypt dan Force SSL.
+Di Nginx Proxy Manager, arahkan domain ke `http://numeria:3000`, aktifkan WebSocket, lalu pasang sertifikat Let's Encrypt dan Force SSL.
 
 ## Verifikasi
 
 ```bash
-docker inspect kota-aljabar --format 'status={{.State.Status}} health={{.State.Health.Status}}'
+docker inspect numeria --format 'status={{.State.Status}} health={{.State.Health.Status}}'
 curl -fsS https://game.ferilee.gurumuda.eu.org/healthz
-docker logs kota-aljabar --since 5m
+docker logs numeria --since 5m
 ```
 
 Setelah dashboard dapat dibuka, buat akun guru, buat satu kelas, lalu terbitkan minimal misi pertama sebelum menguji APK.
@@ -31,4 +31,4 @@ Untuk pilot pertama, terbitkan misi 1–2 saja dan ikuti [`pilot-runbook.md`](pi
 
 ## Backup
 
-Volume `kota_aljabar_data` memuat database kelas dan progres. Backup volume ini secara konsisten saat container dihentikan, atau gunakan mekanisme snapshot SQLite yang tervalidasi. Simpan `.env.production` di password manager, bukan Git.
+Volume `numeria_data` memuat database kelas dan progres. Backup volume ini secara konsisten saat container dihentikan, atau gunakan mekanisme snapshot SQLite yang tervalidasi. Simpan `.env.production` di password manager, bukan Git.

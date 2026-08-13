@@ -1,10 +1,10 @@
-# Runbook pilot Kota Aljabar
+# Runbook pilot Numeria
 
 Pilot pertama memakai dua misi, satu kelas guru, dan minimal dua perangkat Android. Jangan menerbitkan misi 3–10 sebelum hasil pilot ditinjau.
 
 ## 1. Siapkan GitHub dan EAS
 
-Folder ini menjadi repositori privat `ferilee/kota-aljabar`. Setelah repository tersedia, autentikasi Expo lalu hubungkan aplikasi dari folder `mobile`:
+Folder ini menjadi repositori privat `ferilee/numeria`. Setelah repository tersedia, autentikasi Expo lalu hubungkan aplikasi dari folder `mobile`:
 
 ```bash
 pnpm mobile:eas:init
@@ -19,7 +19,7 @@ Buat Expo personal access token dan simpan sebagai repository secret GitHub bern
 
 Jalankan workflow **Publish Backend Image** dengan tag `v0.1.0`. Workflow menolak tag bebas dan menerbitkan:
 
-- `ghcr.io/ferilee/kota-aljabar:v0.1.0`
+- `ghcr.io/ferilee/numeria:v0.1.0`
 - tag `sha-*` untuk pelacakan commit
 
 Di Arcane, buat proyek terpisah memakai `docker-compose.prod.yml` dan `.env.production`. Gunakan dua nilai rahasia berbeda:
@@ -29,7 +29,7 @@ openssl rand -hex 32 # BETTER_AUTH_SECRET
 openssl rand -hex 32 # DEVICE_TOKEN_PEPPER
 ```
 
-Jangan menyalin nilai rahasia dari Dianyssa. Arahkan Nginx Proxy Manager `game.ferilee.gurumuda.eu.org` ke `http://kota-aljabar:3000`, lalu aktifkan Let's Encrypt dan Force SSL.
+Jangan menyalin nilai rahasia dari Dianyssa. Arahkan Nginx Proxy Manager `game.ferilee.gurumuda.eu.org` ke `http://numeria:3000`, lalu aktifkan Let's Encrypt dan Force SSL.
 
 ## 3. Siapkan kelas dan konten
 
@@ -59,4 +59,4 @@ Unduh APK dari halaman build EAS, izinkan pemasangan dari sumber tersebut, lalu 
 - Petunjuk Gemini tersedia ketika online; penilaian benar/salah tetap dilakukan oleh aturan aplikasi.
 - Kedua siswa terlihat di dashboard guru.
 
-Sesudah pengujian, hentikan container sesaat dan backup volume `kota_aljabar_data` sebelum melakukan perubahan konten besar.
+Sesudah pengujian, hentikan container sesaat dan backup volume `numeria_data` sebelum melakukan perubahan konten besar.

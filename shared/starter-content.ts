@@ -11,7 +11,7 @@ export interface GameChallenge extends ChallengeDefinition {
 
 export interface GameMission {
   id: string;
-  worldId: "kota-aljabar";
+  worldId: "numeria";
   position: number;
   title: string;
   story: string;
@@ -41,7 +41,7 @@ const missionSeeds: MissionSeed[] = [
   { slug: "kubah-kuadrat", title: "Kubah Kuadrat", story: "Buka kubah pelindung dengan mengenali akar dan faktor.", competency: "persamaan-kuadrat", difficulty: 4, a: 2, b: 5, x: 4 },
   { slug: "taman-parabola", title: "Taman Parabola", story: "Atur lintasan drone melalui bentuk grafik kuadrat.", competency: "fungsi-kuadrat", difficulty: 4, a: 3, b: -2, x: 5 },
   { slug: "pabrik-ekspresi", title: "Pabrik Ekspresi", story: "Sederhanakan instruksi mesin agar pabrik kembali efisien.", competency: "operasi-aljabar", difficulty: 4, a: 4, b: 3, x: 5 },
-  { slug: "inti-kota", title: "Inti Kota", story: "Gabungkan seluruh kemampuan untuk memulihkan inti Kota Aljabar.", competency: "pemodelan-aljabar", difficulty: 5, a: 6, b: 5, x: 4 },
+  { slug: "inti-kota", title: "Inti Kota", story: "Gabungkan seluruh kemampuan untuk memulihkan inti Numeria.", competency: "pemodelan-aljabar", difficulty: 5, a: 6, b: 5, x: 4 },
 ];
 
 function choiceOptions(correct: number): Array<{ id: string; label: string }> {
@@ -214,7 +214,7 @@ export const starterMissions: GameMission[] = missionSeeds.map((seed, index) => 
   const id = `mission-${String(index + 1).padStart(2, "0")}-${seed.slug}`;
   return {
     id,
-    worldId: "kota-aljabar",
+    worldId: "numeria",
     position: index + 1,
     title: seed.title,
     story: seed.story,
@@ -227,8 +227,8 @@ export const starterMissions: GameMission[] = missionSeeds.map((seed, index) => 
 });
 
 export const starterWorld = {
-  id: "kota-aljabar" as const,
-  title: "Kota Aljabar",
+  id: "numeria" as const,
+  title: "Numeria",
   description: "Pulihkan jaringan kota digital melalui tantangan Aljabar kelas X.",
   version: 1,
 };

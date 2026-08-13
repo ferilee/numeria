@@ -1,13 +1,13 @@
 {
   "expo": {
-    "name": "Kota Aljabar",
-    "slug": "kota-aljabar",
+    "name": "Numeria",
+    "slug": "numeria",
     "version": "0.1.0",
     "orientation": "landscape",
-    "scheme": "kotaaljabar",
+    "scheme": "numeria",
     "userInterfaceStyle": "dark",
     "android": {
-      "package": "id.ferilee.kotaaljabar",
+      "package": "id.ferilee.numeria",
       "versionCode": 1,
       "adaptiveIcon": {
         "backgroundColor": "#050b16"

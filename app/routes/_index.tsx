@@ -22,7 +22,7 @@ export default function TeacherDashboard() {
 
   return <main className="dashboard-shell">
     <header className="topbar">
-      <div><span className="eyebrow">PUSAT KENDALI GURU</span><h1>Kota Aljabar</h1></div>
+      <div><span className="eyebrow">PUSAT KENDALI GURU</span><h1>Numeria</h1></div>
       <div className="live-pill"><span /> Sinkronisasi aktif</div>
     </header>
 

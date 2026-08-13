@@ -1,6 +1,6 @@
-# Kota Aljabar
+# Numeria
 
-Game petualangan matematika SMA bertema kota digital. Siswa memainkan misi Aljabar kelas X melalui APK Android; guru mengelola kelas, konten, dan progres melalui dashboard Agent Native.
+Game petualangan matematika SMA bertema dunia digital. Siswa memainkan misi Aljabar kelas X sebagai materi awal melalui APK Android; guru mengelola kelas, konten, dan progres melalui dashboard Agent Native. Numeria dirancang untuk berkembang ke Geometri, Statistika, Kalkulus, dan topik lainnya.
 
 ## Struktur
 

@@ -18,7 +18,7 @@ async function generateTutorHint(prompt: string, level: number, submitted: unkno
   const baseUrl = (process.env.GEMINI_API_BASE_URL || "https://generativelanguage.googleapis.com/v1beta").replace(/\/$/, "");
   const model = process.env.GEMINI_MODEL || "gemini-3.5-flash";
   const instruction = [
-    "Anda tutor Aljabar kelas X dalam game Kota Aljabar.",
+    "Anda tutor Aljabar kelas X di Numeria.",
     "Berikan tepat satu petunjuk singkat dalam Bahasa Indonesia.",
     "Jangan pernah memberi jawaban akhir, nilai akhir, atau menyelesaikan seluruh soal.",
     `Level petunjuk ${level}: ${level === 1 ? "ajukan pertanyaan pemantik" : level === 2 ? "ingatkan konsep dan langkah berikutnya" : "berikan contoh analog dengan angka berbeda"}.`,

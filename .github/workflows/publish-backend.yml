@@ -10,7 +10,7 @@ on:
 
 env:
   REGISTRY: ghcr.io
-  IMAGE_NAME: ferilee/kota-aljabar
+  IMAGE_NAME: ferilee/numeria
 
 jobs:
   validate-tag:

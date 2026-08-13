@@ -10,7 +10,7 @@ const localeScript = getLocaleInitScript();
 export function Layout({ children }: { children: React.ReactNode }) {
   return <html lang="id" suppressHydrationWarning><head>
     <meta charSet="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#081526" /><title>Kota Aljabar — Dashboard Guru</title>
+    <meta name="theme-color" content="#081526" /><title>Numeria — Dashboard Guru</title>
     <script suppressHydrationWarning dangerouslySetInnerHTML={{ __html: themeScript }} />
     <script suppressHydrationWarning dangerouslySetInnerHTML={{ __html: localeScript }} />
     <Meta /><Links />

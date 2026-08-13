@@ -22,7 +22,7 @@ export default defineEventHandler(async (event) => {
   return {
     version: 1,
     student: { id: session.studentId, displayName: session.displayName },
-    world: { id: "kota-aljabar", title: "Kota Aljabar" },
+    world: { id: "numeria", title: "Numeria" },
     missions: publishedMissions.map((mission) => ({
       ...mission,
       challenges: challengeRows.filter((challenge) => challenge.missionId === mission.id).map((challenge) => ({

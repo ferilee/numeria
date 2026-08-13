@@ -51,7 +51,7 @@ export default function HomeScreen() {
   const progressByMission = new Map(data?.progress.map((item) => [item.missionId, item]) ?? []);
   const totalXp = data?.progress.reduce((sum, item) => sum + item.xp, 0) ?? 0;
   const playerLevel = Math.floor(totalXp / 200) + 1;
-  return <SafeAreaView style={styles.page}><View style={styles.mapHeader}><View><Text style={styles.kicker}>PETA OPERASI</Text><Text style={styles.headerTitle}>Kota Aljabar</Text></View><View style={styles.playerBadge}><Ionicons name="person" color="#45e6ff" size={17} /><Text style={styles.playerName}>{data?.student.displayName}</Text></View></View>
+  return <SafeAreaView style={styles.page}><View style={styles.mapHeader}><View><Text style={styles.kicker}>PETA OPERASI</Text><Text style={styles.headerTitle}>Numeria</Text></View><View style={styles.playerBadge}><Ionicons name="person" color="#45e6ff" size={17} /><Text style={styles.playerName}>{data?.student.displayName}</Text></View></View>
     <View style={styles.rewardStrip}><Text style={styles.rewardText}>LEVEL {playerLevel}</Text><Text style={styles.rewardText}>{totalXp} XP</Text><Text style={styles.rewardText}>KOSMETIK: {totalXp >= 1200 ? "Aura Parabola" : totalXp >= 600 ? "Drone Sumbu" : totalXp >= 250 ? "Jaket Vektor" : "Visor Sian"}</Text></View>
     <ScrollView horizontal contentContainerStyle={styles.missionTrack} showsHorizontalScrollIndicator={false}>
       {data?.missions.map((mission, index) => {
