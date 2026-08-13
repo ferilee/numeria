@@ -3,6 +3,8 @@ services:
     image: ghcr.io/ferilee/numeria:${IMAGE_TAG:?IMAGE_TAG wajib diisi}
     container_name: numeria
     restart: unless-stopped
+    init: true
+    stop_grace_period: 30s
     env_file:
       - ${ENV_FILE:-.env.production}
     environment:
@@ -10,13 +12,21 @@ services:
       PORT: 3000
       DATABASE_URL: file:/app/data/numeria.db
     volumes:
-      - numeria_data:/app/data
+      - /srv/data/numeria/sqlite:/app/data
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+    security_opt:
+      - no-new-privileges:true
+    deploy:
+      resources:
+        limits:
+          cpus: "1.0"
+          memory: 512M
     networks:
       - ferileenet
-
-volumes:
-  numeria_data:
-    name: numeria_data
 
 networks:
   ferileenet:
